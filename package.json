@@ -1,5 +1,5 @@
 {
-  "name": "figma-mcp-pro",
+  "name": "@iflow-mcp/figma-mcp-pro",
   "version": "3.49.0",
   "description": "A Claude Desktop MCP server for Figma that retrieves design data, downloads assets, and processes designer comments for AI-powered design implementation",
   "main": "dist/index.js",
